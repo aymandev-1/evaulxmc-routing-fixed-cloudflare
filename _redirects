@@ -1,0 +1,84 @@
+# EvaulxMC Cloudflare Pages routing
+# IMPORTANT: this file must be named exactly _redirects and be in the root folder.
+
+# Homepage
+/ /index.html 200
+/home /index.html 200
+/home/ /index.html 200
+
+# Main pages - extensionless URLs
+/play /play.html 200
+/play/ /play.html 200
+/modes /modes.html 200
+/modes/ /modes.html 200
+/forum /forum.html 200
+/forum/ /forum.html 200
+/leaderboards /leaderboards.html 200
+/leaderboards/ /leaderboards.html 200
+/punishments /punishments.html 200
+/punishments/ /punishments.html 200
+/player-lookup /player-lookup.html 200
+/player-lookup/ /player-lookup.html 200
+/status /status.html 200
+/status/ /status.html 200
+/events /events.html 200
+/events/ /events.html 200
+/guides /guides.html 200
+/guides/ /guides.html 200
+/stats /stats.html 200
+/stats/ /stats.html 200
+/creator /creator.html 200
+/creator/ /creator.html 200
+/profile /profile.html 200
+/profile/ /profile.html 200
+/settings /settings.html 200
+/settings/ /settings.html 200
+/admin /admin.html 200
+/admin/ /admin.html 200
+/store /store.html 200
+/store/ /store.html 200
+/rules /rules.html 200
+/rules/ /rules.html 200
+/support /support.html 200
+/support/ /support.html 200
+/appeals /appeals.html 200
+/appeals/ /appeals.html 200
+/vote /vote.html 200
+/vote/ /vote.html 200
+/changelog /changelog.html 200
+/changelog/ /changelog.html 200
+/gallery /gallery.html 200
+/gallery/ /gallery.html 200
+/terms /terms.html 200
+/terms/ /terms.html 200
+/privacy /privacy.html 200
+/privacy/ /privacy.html 200
+
+# Redirect .html URLs to cleaner URLs
+/index.html / 301
+/play.html /play 301
+/modes.html /modes 301
+/forum.html /forum 301
+/leaderboards.html /leaderboards 301
+/punishments.html /punishments 301
+/player-lookup.html /player-lookup 301
+/status.html /status 301
+/events.html /events 301
+/guides.html /guides 301
+/stats.html /stats 301
+/creator.html /creator 301
+/profile.html /profile 301
+/settings.html /settings 301
+/admin.html /admin 301
+/store.html /store 301
+/rules.html /rules 301
+/support.html /support 301
+/appeals.html /appeals 301
+/vote.html /vote 301
+/changelog.html /changelog 301
+/gallery.html /gallery 301
+/terms.html /terms 301
+/privacy.html /privacy 301
+
+# Custom not found page
+/* /404.html 404
